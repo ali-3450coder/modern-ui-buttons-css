@@ -17,7 +17,7 @@ Her örnek tek bir HTML dosyasında çalışır; ekstra kurulum gerektirmez.
 
 ### 1) 3D Social Hover
 
-- Dosya: `examples/button01.html`
+- Dosya: `button01.html`
 - İçerik: Facebook, Twitter, Google, Instagram kart tipi hover animasyonları
 - Teknik: 3D perspektif, `skew/rotate` dönüşümleri, katmanlı gölge
 
@@ -27,12 +27,6 @@ Her örnek tek bir HTML dosyasında çalışır; ekstra kurulum gerektirmez.
 - İçerik: Hover ile aktifleşen çok renkli parıltı efekti
 - Teknik: `linear-gradient` + `blur` + `@keyframes`
 
-## Hızlı Başlangıç
-
-1. Repoyu klonlayın veya indirin.
-2. Tarayıcıda aşağıdaki dosyalardan birini açın:
-   - `examples/button01.html`
-   - `examples/button02.html`
 
 ## Teknolojiler
 
@@ -45,14 +39,10 @@ Her örnek tek bir HTML dosyasında çalışır; ekstra kurulum gerektirmez.
 
 ```text
 .
-├── .gitignore
-├── .gitattributes
-├── CONTRIBUTING.md
-├── LICENSE
+├── .git
 ├── README.md
-└── examples/
-   ├── button01.html
-   └── button02.html
+├── button01.html
+└── button02.html
 ```
 
 ## Notlar
@@ -60,11 +50,3 @@ Her örnek tek bir HTML dosyasında çalışır; ekstra kurulum gerektirmez.
 - Proje statik yapıdadır; framework ve build aracı içermez.
 - CDN kullanılan kaynaklar için internet bağlantısı gerekir.
 - Tasarımlar eğitim ve portföy paylaşımı için uygundur.
-
-## Katkı
-
-Katkı süreci için `CONTRIBUTING.md` dosyasına bakabilirsiniz.
-
-## Lisans
-
-Bu proje `MIT` lisansı ile lisanslanmıştır. Ayrıntılar için `LICENSE` dosyasına bakın.
