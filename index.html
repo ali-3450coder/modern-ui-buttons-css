@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSS Buton Koleksiyonu</title>
+  <style>
+    *{ box-sizing:border-box }
+    body{
+      margin:0; padding:40px 20px;
+      background:#161616; color:#f2f2f2;
+      font-family:"Segoe UI",system-ui,sans-serif;
+    }
+    main{ width:min(1240px,100%); margin:0 auto }
+    h1{ margin:0 0 32px; font-size:2rem }
+    .bar{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px 16px; margin-bottom:12px }
+    h2{ margin:0; font-size:1.2rem }
+    a{ color:#7cc4ff }
+    section{ margin-bottom:40px }
+    /* Örnekler geniş ekrana göre çizildi; dar ekranda yana kaydırılır */
+    .frame{ overflow-x:auto; border:1px solid #3a3a3a; border-radius:12px }
+    iframe{ display:block; width:100%; height:420px; border:0 }
+    .wide iframe{ min-width:1200px }
+    /* button02 içinde buton 330px aşağıda başlıyor; boşluk kırpılır */
+    .crop{ height:300px; overflow:hidden }
+    .crop iframe{ height:760px; margin-top:-230px }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>CSS Buton Koleksiyonu</h1>
+    <section>
+      <div class="bar"><h2>3D Social Hover</h2><a href="button01.html">Tam ekran aç</a></div>
+      <div class="frame wide"><iframe src="button01.html" title="3D Social Hover örneği"></iframe></div>
+    </section>
+    <section>
+      <div class="bar"><h2>Glow Button</h2><a href="button02.html">Tam ekran aç</a></div>
+      <div class="frame crop"><iframe src="button02.html" title="Glow Button örneği"></iframe></div>
+    </section>
+  </main>
+</body>
+</html>
